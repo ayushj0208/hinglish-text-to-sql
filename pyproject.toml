@@ -1,0 +1,17 @@
+[project]
+name = "hinglish-sql"
+version = "0.1.0"
+description = "Hinglish text-to-SQL: dataset, execution-accuracy evaluation, LoRA training and an in-browser demo"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["hinglish_sql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

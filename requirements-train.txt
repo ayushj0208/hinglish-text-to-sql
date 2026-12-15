@@ -1,0 +1,9 @@
+# Training and model evaluation. Versions are the ones the CPU smoke test
+# ran with; torch comes from the platform (Kaggle already has it).
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+tokenizers==0.23.3
+safetensors==0.8.0
+# For --load-in-4bit on a GPU. Not used in the CPU smoke test.
+bitsandbytes

@@ -1,0 +1,94 @@
+{
+  "run": "gold",
+  "predictor": "gold",
+  "model": null,
+  "adapter": null,
+  "hints": false,
+  "command": "python eval/run_eval.py --predictor gold --data data/kirana/train.jsonl data/kirana/dev.jsonl data/kirana/test.jsonl data/kirana/freeform_claude.jsonl --name gold",
+  "python": "3.13.18",
+  "started": "2026-12-15T23:11:42+0000",
+  "results": {
+    "data/kirana/train.jsonl": {
+      "n": 748,
+      "execution_accuracy": 1.0,
+      "valid_sql_rate": 1.0,
+      "wrong": 0,
+      "value_only_errors": 0,
+      "by_group": {
+        "items": {
+          "n": 154,
+          "execution_accuracy": 1.0
+        },
+        "lookup": {
+          "n": 231,
+          "execution_accuracy": 1.0
+        },
+        "sales": {
+          "n": 253,
+          "execution_accuracy": 1.0
+        },
+        "udhaar": {
+          "n": 110,
+          "execution_accuracy": 1.0
+        }
+      }
+    },
+    "data/kirana/dev.jsonl": {
+      "n": 99,
+      "execution_accuracy": 1.0,
+      "valid_sql_rate": 1.0,
+      "wrong": 0,
+      "value_only_errors": 0,
+      "by_group": {
+        "items": {
+          "n": 22,
+          "execution_accuracy": 1.0
+        },
+        "lookup": {
+          "n": 33,
+          "execution_accuracy": 1.0
+        },
+        "sales": {
+          "n": 33,
+          "execution_accuracy": 1.0
+        },
+        "udhaar": {
+          "n": 11,
+          "execution_accuracy": 1.0
+        }
+      }
+    },
+    "data/kirana/test.jsonl": {
+      "n": 209,
+      "execution_accuracy": 1.0,
+      "valid_sql_rate": 1.0,
+      "wrong": 0,
+      "value_only_errors": 0,
+      "by_group": {
+        "items": {
+          "n": 44,
+          "execution_accuracy": 1.0
+        },
+        "lookup": {
+          "n": 66,
+          "execution_accuracy": 1.0
+        },
+        "sales": {
+          "n": 66,
+          "execution_accuracy": 1.0
+        },
+        "udhaar": {
+          "n": 33,
+          "execution_accuracy": 1.0
+        }
+      }
+    },
+    "data/kirana/freeform_claude.jsonl": {
+      "n": 40,
+      "execution_accuracy": 1.0,
+      "valid_sql_rate": 1.0,
+      "wrong": 0,
+      "value_only_errors": 0
+    }
+  }
+}

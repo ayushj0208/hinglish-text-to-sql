@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/
+venv/
+.venv/
+web/node_modules/
+web/dist/
+web/public/
+data/spider/
+data/hinglishdb/
+data/bird/
+export-libs

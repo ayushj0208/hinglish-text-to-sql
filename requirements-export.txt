@@ -1,0 +1,22 @@
+# ONNX export for the browser demo (train/export_onnx.py).
+# optimum-onnx needs older transformers, tokenizers and huggingface_hub than
+# training uses, so these go into their own folder on top of the training
+# environment (torch and numpy are reused):
+#   pip install --no-deps --target export-libs -r requirements-export.txt
+#   PYTHONPATH=export-libs python train/export_onnx.py ...
+optimum-onnx[onnxruntime]==0.1.0
+optimum==2.1.0
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface_hub==0.36.2
+onnx==1.23.2
+onnx-ir==1.2.0
+onnxruntime==1.32.0
+protobuf==7.37.0
+ml_dtypes==0.7.0
+flatbuffers==26.12.11
+requests==2.34.2
+urllib3==2.8.1
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22

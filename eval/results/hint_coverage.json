@@ -1,0 +1,30 @@
+{
+  "data/kirana/train.jsonl": {
+    "questions": 748,
+    "values_needed": 712,
+    "values_in_hints": 541,
+    "value_coverage": 0.7598,
+    "questions_fully_covered": 0.8008
+  },
+  "data/kirana/dev.jsonl": {
+    "questions": 99,
+    "values_needed": 112,
+    "values_in_hints": 101,
+    "value_coverage": 0.9018,
+    "questions_fully_covered": 0.8889
+  },
+  "data/kirana/test.jsonl": {
+    "questions": 209,
+    "values_needed": 307,
+    "values_in_hints": 272,
+    "value_coverage": 0.886,
+    "questions_fully_covered": 0.8325
+  },
+  "data/kirana/freeform_claude.jsonl": {
+    "questions": 40,
+    "values_needed": 57,
+    "values_in_hints": 52,
+    "value_coverage": 0.9123,
+    "questions_fully_covered": 0.875
+  }
+}

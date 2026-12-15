@@ -1,0 +1,69 @@
+{
+  "run": "retrieval",
+  "predictor": "retrieval",
+  "model": null,
+  "adapter": null,
+  "hints": false,
+  "command": "python eval/run_eval.py --predictor retrieval --data data/kirana/dev.jsonl data/kirana/test.jsonl data/kirana/freeform_claude.jsonl --name retrieval",
+  "python": "3.13.18",
+  "started": "2026-12-15T23:11:44+0000",
+  "results": {
+    "data/kirana/dev.jsonl": {
+      "n": 99,
+      "execution_accuracy": 0.0,
+      "valid_sql_rate": 1.0,
+      "wrong": 99,
+      "value_only_errors": 11,
+      "by_group": {
+        "items": {
+          "n": 22,
+          "execution_accuracy": 0.0
+        },
+        "lookup": {
+          "n": 33,
+          "execution_accuracy": 0.0
+        },
+        "sales": {
+          "n": 33,
+          "execution_accuracy": 0.0
+        },
+        "udhaar": {
+          "n": 11,
+          "execution_accuracy": 0.0
+        }
+      }
+    },
+    "data/kirana/test.jsonl": {
+      "n": 209,
+      "execution_accuracy": 0.0239,
+      "valid_sql_rate": 1.0,
+      "wrong": 204,
+      "value_only_errors": 1,
+      "by_group": {
+        "items": {
+          "n": 44,
+          "execution_accuracy": 0.0
+        },
+        "lookup": {
+          "n": 66,
+          "execution_accuracy": 0.0455
+        },
+        "sales": {
+          "n": 66,
+          "execution_accuracy": 0.0303
+        },
+        "udhaar": {
+          "n": 33,
+          "execution_accuracy": 0.0
+        }
+      }
+    },
+    "data/kirana/freeform_claude.jsonl": {
+      "n": 40,
+      "execution_accuracy": 0.0,
+      "valid_sql_rate": 1.0,
+      "wrong": 40,
+      "value_only_errors": 0
+    }
+  }
+}

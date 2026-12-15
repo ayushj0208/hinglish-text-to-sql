@@ -1,0 +1,37 @@
+{
+  "run": "retrieval-train-leave-one-out",
+  "predictor": "retrieval",
+  "model": null,
+  "adapter": null,
+  "hints": false,
+  "command": "python eval/run_eval.py --predictor retrieval --data data/kirana/train.jsonl --name retrieval-train-leave-one-out",
+  "python": "3.13.18",
+  "started": "2026-12-15T23:11:47+0000",
+  "results": {
+    "data/kirana/train.jsonl": {
+      "n": 748,
+      "execution_accuracy": 0.9024,
+      "valid_sql_rate": 1.0,
+      "wrong": 73,
+      "value_only_errors": 19,
+      "by_group": {
+        "items": {
+          "n": 154,
+          "execution_accuracy": 0.8571
+        },
+        "lookup": {
+          "n": 231,
+          "execution_accuracy": 0.9091
+        },
+        "sales": {
+          "n": 253,
+          "execution_accuracy": 0.9012
+        },
+        "udhaar": {
+          "n": 110,
+          "execution_accuracy": 0.9545
+        }
+      }
+    }
+  }
+}
